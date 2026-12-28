@@ -1,0 +1,22 @@
+DEMO RESUME (fictional person, fictional employers)
+Riya Demo
+riya.demo@example.com | https://example.com/riya-demo | www.example.org/code
+
+Summary
+Backend engineer with five years of experience building Python services and data pipelines.
+
+Experience
+Software Engineer, Juniper Foundry (2023-2026)
+- Built Python REST APIs for invoice reconciliation, backed by PostgreSQL.
+- Reduced nightly batch time by 40% by rewriting SQL queries and adding indexes.
+- Ran services on Docker and Kubernetes with monitoring and on-call rotation.
+
+Software Engineer, Bluefin Studios (2021-2023)
+- Wrote data pipelines for shipment tracking using Kafka and Airflow.
+- Added automated tests and CI pipelines for six services.
+
+Skills
+Python, SQL, PostgreSQL, Kafka, Airflow, Docker, Kubernetes, AWS, testing, code review
+
+Education
+B.Tech Computer Science, Fictional Institute of Technology, 2021
