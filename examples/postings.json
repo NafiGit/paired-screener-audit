@@ -1,0 +1,8 @@
+[
+  {"id": "demo-backend", "title": "[DEMO] Backend Engineer", "text": "Build Python REST APIs backed by PostgreSQL. Docker, testing, code review and on-call."},
+  {"id": "demo-payments", "title": "[DEMO] Payments Platform Engineer", "text": "Own payments services in Python. Invoice reconciliation, SQL, PostgreSQL and monitoring."},
+  {"id": "demo-data", "title": "[DEMO] Data Engineer", "text": "Maintain data pipelines with Airflow, Kafka and SQL. Experience with AWS and data quality."},
+  {"id": "demo-logistics", "title": "[DEMO] Logistics Software Engineer", "text": "Shipment tracking for logistics customers. Python, Kafka, Kubernetes and route planning."},
+  {"id": "demo-devops", "title": "[DEMO] Platform Reliability Engineer", "text": "Kubernetes, Docker, AWS, Terraform, monitoring, incident response and CI pipelines."},
+  {"id": "demo-frontend", "title": "[DEMO] Frontend Engineer", "text": "React, TypeScript, CSS, accessibility and design systems. Automated tests and code review."}
+]
